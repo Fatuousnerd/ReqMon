@@ -6,4 +6,5 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [react(), crx({ manifest }), tailwindcss()],
+  resolve: { tsconfigPaths: true },
 });

@@ -2,12 +2,13 @@ import { defineManifest } from "@crxjs/vite-plugin";
 
 export default defineManifest({
   manifest_version: 3,
-  name: "chrome-extension starter",
+  name: "ReqMon",
   version: "1.0.0",
 
   action: { default_popup: "index.html" },
+  side_panel: { default_path: "sidepanel.html" },
 
-  permissions: ["storage", "activeTab", "webRequest"],
+  permissions: ["storage", "activeTab", "webRequest", "tabs", "sidePanel"],
 
   host_permissions: ["<all_urls>"],
 

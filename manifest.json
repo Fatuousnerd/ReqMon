@@ -1,6 +1,6 @@
 {
-  "name": "Extension Starter",
-  "description": "Base Level Extension",
+  "name": "ReqMon",
+  "description": "Monitor Live Network Requests performed by the active tab.",
   "version": "1.0",
   "manifest_version": 3,
   "action": {
