@@ -15,15 +15,6 @@ const SidePanel = () => {
   const [reqs, setReqs] = useState<any[]>([]);
   const [method, setMethod] = useState<string>("all");
   const [type, setType] = useState<string>("all");
-  //   const ex = [
-  //     {
-  //       method: "GET",
-  //       tabId: "123",
-  //       timeStamp: "123",
-  //       type: "css",
-  //       url: "http://url.com",
-  //     },
-  //   ];
 
   const MethodSelect = () => {
     return (
